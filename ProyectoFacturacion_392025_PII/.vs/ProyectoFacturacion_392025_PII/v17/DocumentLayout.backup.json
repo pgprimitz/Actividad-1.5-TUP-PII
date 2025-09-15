@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\ProyectoFacturacion_392025_PII\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A09A3AB2-26D4-4599-9C28-7F359D51E03D}|..\\WebAPI\\WebAPI.csproj|c:\\users\\nutel\\desktop\\proyectosprogramacion\\webapi\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09A3AB2-26D4-4599-9C28-7F359D51E03D}|..\\WebAPI\\WebAPI.csproj|c:\\users\\nutel\\desktop\\proyectosprogramacion\\webapi\\controllers\\budgetscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E82588DA-C8AA-4AB0-A277-6C7AB64EFC58}|ProyectoFacturacion_392025_PII.csproj|c:\\users\\nutel\\desktop\\proyectosprogramacion\\proyectofacturacion_392025_pii\\services\\ibudgetservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E82588DA-C8AA-4AB0-A277-6C7AB64EFC58}|ProyectoFacturacion_392025_PII.csproj|solutionrelative:services\\ibudgetservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09A3AB2-26D4-4599-9C28-7F359D51E03D}|..\\WebAPI\\WebAPI.csproj|c:\\users\\nutel\\desktop\\proyectosprogramacion\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 288,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBudgetServices.cs",
+              "DocumentMoniker": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\ProyectoFacturacion_392025_PII\\Services\\IBudgetServices.cs",
+              "RelativeDocumentMoniker": "Services\\IBudgetServices.cs",
+              "ToolTip": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\ProyectoFacturacion_392025_PII\\Services\\IBudgetServices.cs",
+              "RelativeToolTip": "Services\\IBudgetServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:36:08.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BudgetsController.cs",
+              "DocumentMoniker": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\WebAPI\\Controllers\\BudgetsController.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Controllers\\BudgetsController.cs",
+              "ToolTip": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\WebAPI\\Controllers\\BudgetsController.cs",
+              "RelativeToolTip": "..\\WebAPI\\Controllers\\BudgetsController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwGwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T23:20:18.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArticlesController.cs",
+              "DocumentMoniker": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\WebAPI\\Controllers\\ArticlesController.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Controllers\\ArticlesController.cs",
+              "ToolTip": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\WebAPI\\Controllers\\ArticlesController.cs",
+              "RelativeToolTip": "..\\WebAPI\\Controllers\\ArticlesController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAswHgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:32:01.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\nutel\\Desktop\\ProyectosProgramacion\\WebAPI\\Program.cs",
+              "RelativeToolTip": "..\\WebAPI\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:29:25.835Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
